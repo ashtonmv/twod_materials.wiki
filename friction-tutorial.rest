@@ -26,7 +26,7 @@ converged relaxation run and then perform the following:
 
 and several jobs will be submitted to the queue. You can reduce the number of
 calculations (at the expense of getting a coarser gamma surface) by increasing
-``step_size``, and vice sersa. Your directory should look something like this:
+``step_size``, and vice versa. Your directory should look something like this:
 
 .. code-block:: bash
 
