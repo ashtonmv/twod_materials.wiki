@@ -6,7 +6,9 @@ can download one for MoS2 **here** and then follow this tutorial literally), you
 can place it in a directory named after its formula (*You can name the directory
 whatever you want, but the formula name seems to make sense*). Then, all you
 have to do is run the following as a script or interactive (ipython) session:
-::
+
+.. code-block:: python
+
    import os
 
    from twod_materials.stability.startup import relax
@@ -18,7 +20,9 @@ have to do is run the following as a script or interactive (ipython) session:
 
 and the job is submitted to the queue. Your directory should look something like
 this:
-::
+
+.. code-block:: bash
+
   MoS2/
     POSCAR   KPOINTS   INCAR   POTCAR   vdw_kernel.bindat   runjob
 
@@ -33,7 +37,9 @@ it's pretty easy to do, so you should probably do it sooner rather than later.
 
 To do this, you need to find out what the competing phases are and then relax
 them. The script below will do both of these things for us:
-::
+
+.. code-block:: python
+
   import os
 
   from twod_materials.stability.startup import relax
@@ -42,15 +48,15 @@ them. The script below will do both of these things for us:
 
 
   if not os.path.isdir('competing_phases'):
-    os.mkdir('competing_phases')
+      os.mkdir('competing_phases')
 
   os.chdir('MoS2')
   competing_phases = get_competing_phases()
   os.chdir('../')
 
   for competing_phase in competing_phases:
-    if not os.path.isdir('competing_phases/{}'.format(competing_phase[0])):
-      os.mkdir('competing_phases/{}'.format(competing_phase[0]))
+      if not os.path.isdir('competing_phases/{}'.format(competing_phase[0])):
+          os.mkdir('competing_phases/{}'.format(competing_phase[0]))
     os.chdir('competing_phases/{}'.format(competing_phase[0]))
     get_structure_by_mpid(competing_phase[1]).to('POSCAR', 'POSCAR')
     relax(dim=3)
@@ -62,7 +68,9 @@ anything, but certain other functions in twod_materials assume it is called
 explicitly when calling those functions.
 
 Now your directories should look like this:
-::
+
+.. code-block:: bash
+
   MoS2/
     POSCAR   KPOINTS   INCAR   POTCAR   vdw_kernel.bindat   runjob
   competing_phases/
@@ -76,7 +84,9 @@ Calculating a material's hull distance
 --------------------------------------
 After the 2D and 3D relaxations are all done, you can calculate your material's
 hull distance (also frequently called formation energy) by the following:
-::
+
+.. code-block:: python
+
   import os
 
   from twod_materials.stability.analysis import get_hull_distance
@@ -94,7 +104,9 @@ Plotting hull distances
 If you've followed the above steps for multiple 2D materials and want a
 publication-quality plot comparing their hull distances, the following might
 help you:
-::
+
+.. code-block:: python
+
   from twod_materials.stability.analysis import plot_hull_distances
 
 
