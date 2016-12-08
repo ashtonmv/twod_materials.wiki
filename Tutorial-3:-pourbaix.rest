@@ -30,6 +30,8 @@ is easy:
 and you should have a plot named ``MoS2_1e-3.pdf``. ``ion_concentration`` is in
 Molar, and should generally be somewhere between 1e-8 and 1.
 
+!https://s3.amazonaws.com/mashton/twod_materials_logo.png!
+
 Calibrating the ``pourbaix`` module to a new parameter set
 ------------------------------------------------------
 I almost titled this section "Dabbling in the dark arts", because it can be a
