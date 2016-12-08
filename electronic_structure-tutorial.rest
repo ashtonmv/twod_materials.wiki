@@ -1,5 +1,5 @@
 The Basics
-##########
+==========
 
 Running band structure calculations
 -----------------------------------
@@ -119,7 +119,7 @@ They will all be plotted on top of the redox potential edges of H2O; those with
 edges enveloping the water band might be used as photocatalysts.
 
 Advanced Stuff
-##############
+==============
 
 Maybe you're bored with plotting band structures and band edges. Fair enough,
 there are functions in here for you too.
