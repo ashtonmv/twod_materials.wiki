@@ -123,4 +123,4 @@ That's a pretty quick but thorough tour of everything you can do with the
 ``stability`` module in twod_materials.
 
 
-.. |Stability|: https://s3.amazonaws.com/mashton/stability_plot.pdf
+.. |Stability| image:: https://s3.amazonaws.com/mashton/stability_plot.png
