@@ -78,7 +78,7 @@ locations on your gamma surface. These calculations can be run automatically:
 You can also specify the basin and peak
 locations by hand, like ``run_normal_force_calculations((0x0, 3x6))``.
 
-Calculating normal\lateral forces and the coefficient of friction
+Calculating normal/lateral forces and the coefficient of friction
 -----------------------------------------------------------------
 Once these calculations are done running, you're done running jobs. The normal
 force between the two layers (F_N) can be calculated as the instantaneous slope
