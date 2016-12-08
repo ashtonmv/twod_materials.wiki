@@ -1,6 +1,3 @@
-About twod_materials
-====================
-
 Overview
 --------
 ``twod_materials`` is a library of functions that I've used in my research on
