@@ -1,5 +1,5 @@
-Basic Relaxation
-----------------
+Running a basic relaxation
+--------------------------
 Let's start with the most basic thing we routinely have to do in VASP: relax a
 structure. Assuming you already have a valid POSCAR file for our material (You
 can download one for MoS2 **here** and then follow this tutorial literally), you
