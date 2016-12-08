@@ -1,4 +1,4 @@
-The intercalation module is designed for users who want to investigate a 2D
+The ``intercalation`` module is designed for users who want to investigate a 2D
 material's ionic storage capacity for applications like battery anodes.
 Technically, it is used to intercalate ions into the layered form of the 2D
 material, since you can't really intercalate anything into a single layer.
