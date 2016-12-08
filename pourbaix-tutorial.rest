@@ -6,7 +6,9 @@ with the input parameters used by ``twod_materials.stability.startup.relax()``.
 If you've used those *same* parameters, by which I mean the default POTCAR
 files, INCAR parameters, and KPOINT density, then plotting the Pourbaix diagram
 is easy:
-::
+
+.. code-block:: python
+
    import os
 
    from twod_materials.pourbaix.analysis import plot_pourbaix_diagram
@@ -59,7 +61,9 @@ account for their gas phase entropy. The ``Calibrator`` object in
 ``twod_materials.pourbaix.startup`` is designed to handle all of these
 corrections. To use it, you need to run something like this, probably in a
 unique directory named after the calibration set you're using:
-::
+
+.. code-block:: python
+
   from twod_materials.pourbaix.startup import Calibrator
 
 
@@ -74,7 +78,9 @@ files, INCAR parameters, and KPOINTS densities specified. You need to put *all*
 of your INCAR parameters into incar_dict, and you *need* to include
 oxygen in the potcar_symbols. Now your directory structure should look something
 like this:
-::
+
+.. code-block:: bash
+
   Mo/
     input_files...
     ref/
@@ -86,7 +92,9 @@ like this:
 
 and then, once all of the calculations are finished running, you can calculate
 all the corrections for each element by running:
-::
+
+.. code-block:: python
+
   from twod_materials.pourbaix.startup import Calibrator
 
 
