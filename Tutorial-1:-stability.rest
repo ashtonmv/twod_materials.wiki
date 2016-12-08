@@ -115,5 +115,12 @@ help you:
   hull_distances = {'C': 0.066, 'MoS2': 0.053, 'BN': 0.072}
   plot_hull_distances(hull_distances)
 
+That will save an image called ``stability_plot.pdf``, which will look like this:
+
+|Stability|
+
 That's a pretty quick but thorough tour of everything you can do with the
 ``stability`` module in twod_materials.
+
+
+.. |Stability|: https://s3.amazonaws.com/mashton/stability_plot.pdf
