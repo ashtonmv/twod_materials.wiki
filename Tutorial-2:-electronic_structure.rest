@@ -203,7 +203,8 @@ with the same INCAR that you used for the SOC band structure calculation:
   os.chdir('BiTeCl/SOC_bands')  # Just an example
   write_circle_mesh_kpoints(center=(0, 0, 0), radius=0.1, resolution=20)
 
-Submit the job however you want.
+``resolution`` is the number of mesh points along the x- and y- radii of
+the mesh. After this, you can submit the job however you want.
 
 To plot the spin texture of the two cone-shaped bands (one outer and one
 inner), we made ``plot_spin_texture()``. Please note that you need to figure out
