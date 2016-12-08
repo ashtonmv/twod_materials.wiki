@@ -55,8 +55,8 @@ original relaxation directory, like this:
 
 That directory structure will be required to use the analysis tools below.
 
-Plotting phase diagram and voltages
------------------------------------
+Plotting the phase diagram and voltage profile
+----------------------------------------------
 Similarly to ``startup``, the ``analysis`` submodule also only has one function,
 because there was really only one thing I cared about when I wrote this module:
 batteries. If you have set up and relaxed several structures with a range of
