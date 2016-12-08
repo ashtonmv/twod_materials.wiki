@@ -25,7 +25,7 @@ tell you at what pH, voltage, and ion concentration it is stable. If it is not,
 it will tell you what it will probably dissolve into. Experimentalists love that
 kind of stuff.
 
-Calibrating the Pourbaix Module to a new parameter set
+Calibrating the ``pourbaix`` module to a new parameter set
 ------------------------------------------------------
 I almost titled this section "Dabbling in the dark arts", because it can be a
 really messy endeavor. I just want to reiterate that unless you have an
