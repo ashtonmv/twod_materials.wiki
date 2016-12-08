@@ -1,3 +1,12 @@
+Pourbaix diagrams will
+tell you whether or not a material is stable in water. If it is, it will
+tell you at what pH, voltage, and ion concentration it is stable. If it is not,
+it will tell you what it will probably dissolve into. Experimentalists love that
+kind of stuff, and we love experimentalists, so it's pretty cool that we can
+calculate Pourbaix diagrams from first-principles. The credit for this method
+mostly goes to Kristin Persson and her co-authors on `this paper`_, which I highly
+recommend reading, especially if you use this module.
+
 Plotting a Pourbaix diagram
 ---------------------------
 For the most part, there is exactly one thing you should ever use this module
@@ -19,11 +28,7 @@ is easy:
    os.chdir('../')
 
 and you should have a plot named ``MoS2_1e-3.pdf``. ``ion_concentration`` is in
-Molar, and should generally be somewhere between 1e-8 and 1. This diagram will
-tell you whether or not your 2D material is stable in water. If it is, it will
-tell you at what pH, voltage, and ion concentration it is stable. If it is not,
-it will tell you what it will probably dissolve into. Experimentalists love that
-kind of stuff.
+Molar, and should generally be somewhere between 1e-8 and 1.
 
 Calibrating the ``pourbaix`` module to a new parameter set
 ------------------------------------------------------
@@ -108,3 +113,5 @@ values into the ``end_members.yaml`` in the pourbaix module as well.
 
 Now you are ready to plot the pourbaix diagram just like in the example at the
 top of the page. Wasn't that fun?
+
+.. _this paper: http://journals.aps.org/prb/abstract/10.1103/PhysRevB.85.235438
