@@ -1,3 +1,5 @@
+``electronic_structure`` contains functions for calculating and analyzing your 2D material's electronic properties, with a special focus on its band structure. Part 1 of the tutorial below shows how you can perform and analyze 2D band structure calculations in VASP using both PBE and HSE xc-functionals. Part 2 has more fancy stuff that don't necessarily apply to all 2D materials (*e.g.* looking at Rashba spin-splitting), but that you might find useful.
+
 Part 1: the basics
 ==================
 
