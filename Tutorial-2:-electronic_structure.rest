@@ -1,5 +1,5 @@
-The Basics
-==========
+Part 1: the basics
+==================
 
 Running band structure calculations
 -----------------------------------
@@ -132,8 +132,8 @@ Then the following script will plot all of their band edges:
 They will all be plotted on top of the redox potential edges of H2O; those with
 edges enveloping the water band might be used as photocatalysts.
 
-Advanced Stuff
-==============
+Part 2: advanced stuff
+======================
 
 Maybe you're bored with plotting band structures and band edges. Fair enough,
 there are functions in here for you too.
