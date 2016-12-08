@@ -2,6 +2,6 @@
 Support
 =======
 
-The easiest way to get help with the project is to open an issue on Github_.
+The easiest way to get help with the project is to open `an issue`_.
 
-.. _Github: http://github.com/ashtonmv/twod_materials/issues
+.. _an issue: http://github.com/ashtonmv/twod_materials/issues
