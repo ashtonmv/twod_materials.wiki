@@ -159,26 +159,6 @@ semiconductor, this function is for you:
 That will give you a dictionary of results. You can check the documentation on
 ``get_effective_mass()`` for details on what it returns.
 
-Finding Dirac nodes
--------------------
-If you have a lot of materials you're working on, you can use
-``find_dirac_nodes()`` to check if any of them have dirac band crossings at or
-near the fermi level:
-
-.. code-block:: python
-
-  import os
-
-  from twod_materials.electronic_structure.analysis import find_dirac_nodes
-
-
-  os.chdir('MoS2/pbe_bands')
-  print find_dirac_nodes()
-  os.chdir('../../')
-
-If you find any that do and win a nobel prize, don't forget to mention me in
-your speech :)
-
 Rashba spin texture
 -------------------
 Should you have a material without centrosymmetry and with large atoms for
