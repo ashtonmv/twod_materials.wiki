@@ -89,6 +89,8 @@ orbital projections to plot. An example in our case might be:
   plot_orb_projected_bands(orbitals)
   os.chdir('../../')
 
+|Orbital Bands|
+
 Finding and plotting band edges
 -------------------------------
 Another interesting thing to analyze are the material's band edge locations.
@@ -132,6 +134,8 @@ Then the following script will plot all of their band edges:
 
 
   plot_band_alignments(['MoS2', 'VS2', 'BN'], run_type='PBE')
+
+|Band Alignments|
 
 They will all be plotted on top of the redox potential edges of H2O; those with
 edges enveloping the water band might be used as photocatalysts.
@@ -204,8 +208,14 @@ it the *x* and *y* coordinates of the center of the k-mesh you made above:
   os.chdir('BiTeCl/SOC_bands')
   plot_spin_texture(inner_index=34, outer_index=35, center=(0, 0))
 
+Note that the image below has been put together from the outputs of ``plot_spin_texture()``.
+|Spin Texture|
+
 That's pretty much everything you can do with the ``electronic_structure``
 module.
 
 
 .. |Normal Bands| image:: https://s3.amazonaws.com/mashton/band_structure.png
+.. |Orbital Bands| image:: https://s3.amazonaws.com/mashton/orb_projected_bands.png
+.. |Band Alignments| image:: https://s3.amazonaws.com/mashton/band_alignments.png
+.. |Spin Texture| image:: https://s3.amazonaws.com/mashton/rashba_plot.png
