@@ -62,6 +62,8 @@ corresponding densities of states like so:
   plot_density_of_states()
   os.chdir('../../')
 
+|Normal Bands|
+
 Also hopefully very easy. Thanks to the powerful tools in pymatgen, it's also
 easy to get some more cool insights from these band structures. In
 ``twod_materials.electronic_structure.analysis`` you can also plot band
@@ -204,3 +206,6 @@ it the *x* and *y* coordinates of the center of the k-mesh you made above:
 
 That's pretty much everything you can do with the ``electronic_structure``
 module.
+
+
+.. |Normal Bands| image:: https://s3.amazonaws.com/mashton/band_structure.png
