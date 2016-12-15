@@ -117,4 +117,4 @@ Now you are ready to plot the pourbaix diagram just like in the example at the
 top of the page. Wasn't that fun?
 
 .. _this paper: http://journals.aps.org/prb/abstract/10.1103/PhysRevB.85.235438
-.. |Pourbaix| image:: https://s3.amazonaws.com/mashton/mos2_pourbaix.png
+.. |Pourbaix| image:: https://s3.amazonaws.com/mashton/MoS2_0.001.png
