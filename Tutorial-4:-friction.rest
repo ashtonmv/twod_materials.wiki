@@ -49,6 +49,8 @@ this:
   plot_gamma_surface()
   os.chdir('../../../')
 
+|Gamma Surface|
+
 It should have some symmetry to it if all your calculations converged nicely.
 You can clearly see the bins and peaks in this plot, but if you want to identify
 where they are automatically- like if you are doing this for lots of materials
@@ -71,12 +73,12 @@ locations on your gamma surface. These calculations can be run automatically:
   from twod_materials.friction.analysis import get_basin_and_peak_locations
 
 
-  os.chdir('MoS2/friction')
+  os.chdir('MoS2')
   run_normal_force_calculations(get_basin_and_peak_locations())
   os.chdir('../../')
 
 You can also specify the basin and peak
-locations by hand, like ``run_normal_force_calculations((0x0, 3x6))``.
+locations by hand, like ``run_normal_force_calculations(('2x5', '0x0'))``.
 
 Calculating normal/lateral forces and the coefficient of friction
 -----------------------------------------------------------------
@@ -100,7 +102,7 @@ along with the corresponding F_f's and \mu's:
       get_mu_vs_F_N
 
 
-  os.chdir('MoS2/friction')
+  os.chdir('MoS2')
   print get_mu_vs_F_N(get_basin_and_peak_locations()[0])
   os.chdir('../')
 
@@ -126,4 +128,9 @@ below:
   plot_normal_force(basin)
   plot_mu_vs_F_N(basin)
 
+|Normal Force|
+
 And shazam, you've got a lot of nice results to report on.
+
+.. |Gamma Surface| image:: https://s3.amazonaws.com/mashton/gamma_surface.png
+.. |Normal Force| image:: https://s3.amazonaws.com/mashton/F_N.png
