@@ -45,7 +45,7 @@ this:
   from twod_materials.friction.analysis import plot_gamma_surface
 
 
-  os.chdir('MoS2/friction/lateral')
+  os.chdir('MoS2')
   plot_gamma_surface()
   os.chdir('../../../')
 
