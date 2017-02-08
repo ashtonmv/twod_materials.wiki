@@ -179,7 +179,7 @@ transport in the material, and can be retrieved using the
   from twod_materials.electronic_structure.analysis import get_fermi_velocities
 
 
-  os.chdir('MoS2/pbe_bands')
+  os.chdir('VS2/pbe_bands')
   print get_fermi_velocities()
   os.chdir('../')
 
